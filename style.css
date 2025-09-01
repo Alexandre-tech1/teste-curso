@@ -1,0 +1,109 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background: #fff8f0;
+  color: #333;
+}
+
+header {
+  background: #e07b7b;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: .5rem;
+}
+
+nav a {
+  color: white;
+  margin: 0 .5rem;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover, .ativo {
+  text-decoration: underline;
+}
+
+main {
+  padding: 2rem;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 1rem;
+  color: #b32d2d;
+}
+
+/* GRID do cardápio */
+.grid-cardapio {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.grid-cardapio .item {
+  background: white;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform .2s;
+}
+
+.grid-cardapio .item:hover {
+  transform: scale(1.05);
+}
+
+.grid-cardapio img {
+  max-width: 100%;
+  border-radius: 6px;
+}
+
+.grid-cardapio h3 {
+  margin: .5rem 0;
+  color: #e07b7b;
+}
+
+/* Formulário */
+.form-contato {
+  max-width: 400px;
+  margin: 0 auto;
+  display: grid;
+  gap: .8rem;
+}
+
+input, textarea, button {
+  padding: .7rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+button {
+  background: #e07b7b;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #c05a5a;
+}
+
+/* Rodapé */
+footer {
+  background: #e07b7b;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
